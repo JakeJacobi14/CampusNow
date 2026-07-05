@@ -1,5 +1,8 @@
 # CampusNow
 
+- [Devpost](https://devpost.com/software/campusnow)
+- [Demo Video](https://www.youtube.com/watch?v=NDS8s3Lm3n4&time_continue=17&source_ve_path=MjM4NTE&embeds_referring_euri=https%3A%2F%2Fdevpost.com%2F)
+
 The ultimate digital guide to Purdue University — a live interactive map showing real-time busyness levels, user-reported alerts, and detailed info for every building on campus.
 
 Built in 24 hours for a hackathon.
