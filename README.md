@@ -40,7 +40,7 @@ Firebase · Firebase App Hosting · Firestore · Leaflet.js · Lucide React · N
 
 ## Team
 
-Built during a 24-hour hackathon by [Jake Jacobi](https://github.com/JakeJacobi14) and [Nathan Simpson](https://github.com/nathansimpson2007).
+Built during a 24-hour hackathon by Jake Jacobi, Nathan Simpson, Saahil Bakhru, and Daniel Ludwig
 
 ## Status
 
